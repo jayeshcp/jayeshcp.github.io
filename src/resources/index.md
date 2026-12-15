@@ -7,7 +7,6 @@ title: Useful resources
 
 ### Tech interviews related
 
-- [JavaScript Questions: Front-end Developer Interview Questions](https://h5bp.org/Front-end-Developer-Interview-Questions/questions/javascript-questions/)
 - [donnemartin/system-design-primer: Learn how to design large-scale systems](https://github.com/donnemartin/system-design-primer)
 - [System design concepts for senior engineers](https://interviewing.io/guides/system-design-interview/part-two)
 
